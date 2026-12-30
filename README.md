@@ -4,7 +4,7 @@
 
 **Cliente VPN multiprotocolo de alto rendimiento, seguridad reforzada y soporte multilenguaje para Android.**
 
-[![Última versión](https://img.shields.io/badge/versi%C3%B3n-v1.6.0-2563EB?style=for-the-badge)](https://github.com/Depwisescript/DepwiseVPN-Releases/releases/latest)
+[![Última versión](https://img.shields.io/badge/versi%C3%B3n-v1.6.1-2563EB?style=for-the-badge)](https://github.com/Depwisescript/DepwiseVPN-Releases/releases/latest)
 [![Android](https://img.shields.io/badge/Android-5.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Depwisescript/DepwiseVPN-Releases/releases/latest)
 [![Protocolos](https://img.shields.io/badge/protocolos-17-7C3AED?style=for-the-badge)](#-protocolos-soportados)
 [![Idiomas](https://img.shields.io/badge/idiomas-7-0891B2?style=for-the-badge)](#-idiomas-disponibles)
@@ -20,14 +20,14 @@
 
 ---
 
-## Descarga Directa (`v1.6.0`)
+## Descarga Directa (`v1.6.1`)
 
 Elige la variante que mejor se adapte a tu dispositivo Android:
 
 | Variante | Arquitectura | Tamaño | Recomendada para | Enlace directo |
 | :--- | :--- | :---: | :--- | :---: |
 | **ARM64 (Recomendada)** | `arm64-v8a` | 47.8 MB | Teléfonos Android modernos de 64 bits (motor completo). | [Descargar APK](https://github.com/Depwisescript/DepwiseVPN-Releases/releases/latest/download/DepwiseVPN-arm64-v8a.apk) |
-| **Universal** | `arm64-v8a` + `armeabi-v7a` | 58.0 MB | Instalador único compatible con 64 bits y 32 bits. | [Descargar APK](https://github.com/Depwisescript/DepwiseVPN-Releases/releases/latest/download/DepwiseVPN-universal.apk) |
+| **Universal** | `arm64-v8a` + `armeabi-v7a` | 58.1 MB | Instalador único compatible con 64 bits y 32 bits. | [Descargar APK](https://github.com/Depwisescript/DepwiseVPN-Releases/releases/latest/download/DepwiseVPN-universal.apk) |
 | **ARM32 (Ligera)** | `armeabi-v7a` | 13.7 MB | Dispositivos Android antiguos de 32 bits (protocolos DNS/túnel compatibles). | [Descargar APK](https://github.com/Depwisescript/DepwiseVPN-Releases/releases/latest/download/DepwiseVPN-armeabi-v7a.apk) |
 
 > **Tip:** Si no sabes qué arquitectura usa tu teléfono, descarga **`DepwiseVPN-universal.apk`**. En la mayoría de equipos actuales (2018 en adelante), **`DepwiseVPN-arm64-v8a.apk`** es la opción ideal y más ligera.
@@ -40,9 +40,9 @@ Todas las APKs están firmadas con esquemas **V1 + V2 + V3** usando la llave ofi
 
 | Archivo | SHA-256 |
 | :--- | :--- |
-| `DepwiseVPN-arm64-v8a.apk` | `4d7aa48ff6f290705385ba9b9f65a3fa174a378db68b1a9c9ea8d3c100ab7ee8` |
-| `DepwiseVPN-universal.apk` | `1d26c4c648a46a37c8c128f651f12e17208fd8427d2935c1eca4a92e50625d6a` |
-| `DepwiseVPN-armeabi-v7a.apk` | `2d60dccbeb67297323112b6f96ee2d6010b516f293126c797fd3f67c38d3d494` |
+| `DepwiseVPN-arm64-v8a.apk` | `d075e05246ccd390f19dccf2cf40b6a67a3647137c9fc82f66e18245c11a5131` |
+| `DepwiseVPN-universal.apk` | `b5d70050328c604ff2d09324cb07f5d242ee300972bc2e054e5ab42bc85b7990` |
+| `DepwiseVPN-armeabi-v7a.apk` | `fce95cd54a51c9ae2073ef7260bf11665d0e8e87a209aebeedc77a421886925f` |
 
 ```bash
 sha256sum DepwiseVPN-arm64-v8a.apk DepwiseVPN-universal.apk DepwiseVPN-armeabi-v7a.apk
@@ -64,13 +64,20 @@ Depwise VPN integra **17 modos de túnel** organizados para máxima compatibilid
 
 ---
 
-## Novedades Destacadas en `v1.6.0`
+## Novedades Destacadas en `v1.6.1`
 
-- **4 nuevos protocolos DNS de última generación:** incorporación nativa de **SoarDNS**, **Slipstream**, **VayDNS** y **NoizDNS**.
+- **Selección y favoritos por clave única:** evita colisiones entre servidores con el mismo nombre, manteniendo compatibilidad con favoritos anteriores.
+- **Filtro local más preciso y manejo mejorado de caché:** conserva el catálogo remoto actualizado dentro de la misma versión y renueva los servidores integrados al actualizar la app.
+- **Autenticación dinámica en Java puro:** elimina la dependencia de librería nativa externa para la firma de credenciales dinámicas en conexiones SSH.
+- **Validación mejorada de V2Ray en Red Global:** los servidores V2Ray de Red Global ya no solicitan UUID manual del cliente y validan la configuración incluida.
+- **Catálogo de Red Global actualizado (`684` servidores):** incluye filtrado de entradas SlowDNS incompletas y soporte ampliado para perfiles V2Ray.
+
+### Aspectos heredados de `v1.6.0`
+
+- **4 nuevos protocolos DNS de última generación:** **SoarDNS**, **Slipstream**, **VayDNS** y **NoizDNS**.
 - **Blindaje de seguridad `DW3:` y librería nativa `libdwsec.so`:** cifrado `AES-256-GCM` con `PBKDF2-HMAC-SHA256` (30 000 iteraciones) vinculado al certificado de firma, retrocompatible con archivos `DW2:` y `V1`.
-- **Protección de datos y privacidad:** almacenamiento local cifrado, sanitización completa de logs, protección contra capturas (`FLAG_SECURE`) en pantallas sensibles y control anti-retroceso de reloj.
-- **Interfaz multilenguaje con soporte RTL:** cambio automático según el idioma del sistema y selector manual dentro de la app.
-- **Actualizaciones OTA públicas:** el verificador interno consulta este repositorio oficial y selecciona automáticamente la APK adecuada para la arquitectura (`ABI`) de tu dispositivo.
+- **Protección de datos y privacidad:** almacenamiento local cifrado, sanitización completa de logs, protección contra capturas (`FLAG_SECURE`) y control anti-retroceso de reloj.
+- **Interfaz multilenguaje con soporte RTL y actualizaciones OTA públicas.**
 
 ---
 
@@ -90,7 +97,7 @@ Detección automática según el sistema o cambio manual desde **Ajustes** o el 
 
 ## Guía Rápida de Instalación
 
-1. Descarga la APK recomendada desde la tabla de [Descarga Directa](#descarga-directa-v160) (o desde [Releases](https://github.com/Depwisescript/DepwiseVPN-Releases/releases/latest)).
+1. Descarga la APK recomendada desde la tabla de [Descarga Directa](#descarga-directa-v161) (o desde [Releases](https://github.com/Depwisescript/DepwiseVPN-Releases/releases/latest)).
 2. Abre el archivo descargado en tu dispositivo Android.
 3. Si el sistema lo solicita, autoriza **Instalar aplicaciones desconocidas** para tu navegador o gestor de archivos.
 4. Instala (o actualiza sobre tu versión anterior sin perder tus datos si coincide la firma oficial).
