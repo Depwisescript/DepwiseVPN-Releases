@@ -4,7 +4,7 @@
 
 **Cliente VPN multiprotocolo de alto rendimiento, seguridad reforzada y soporte multilenguaje para Android.**
 
-[![Última versión](https://img.shields.io/badge/versi%C3%B3n-v1.6.2-2563EB?style=for-the-badge)](https://github.com/Depwisescript/DepwiseVPN-Releases/releases/latest)
+[![Última versión](https://img.shields.io/badge/versi%C3%B3n-v1.6.3-2563EB?style=for-the-badge)](https://github.com/Depwisescript/DepwiseVPN-Releases/releases/latest)
 [![Android](https://img.shields.io/badge/Android-5.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Depwisescript/DepwiseVPN-Releases/releases/latest)
 [![Protocolos](https://img.shields.io/badge/protocolos-17-7C3AED?style=for-the-badge)](#-protocolos-soportados)
 [![Idiomas](https://img.shields.io/badge/idiomas-7-0891B2?style=for-the-badge)](#-idiomas-disponibles)
@@ -20,15 +20,15 @@
 
 ---
 
-## Descarga Directa (`v1.6.2`)
+## Descarga Directa (`v1.6.3`)
 
 Elige la variante que mejor se adapte a tu dispositivo Android:
 
 | Variante | Arquitectura | Tamaño | Recomendada para | Enlace directo |
 | :--- | :--- | :---: | :--- | :---: |
-| **ARM64 (Recomendada)** | `arm64-v8a` | 47.6 MB | Teléfonos Android modernos de 64 bits (motor completo). | [Descargar APK](https://github.com/Depwisescript/DepwiseVPN-Releases/releases/latest/download/DepwiseVPN-arm64-v8a.apk) |
-| **Universal** | `arm64-v8a` + `armeabi-v7a` | 57.9 MB | Instalador único compatible con 64 bits y 32 bits. | [Descargar APK](https://github.com/Depwisescript/DepwiseVPN-Releases/releases/latest/download/DepwiseVPN-universal.apk) |
-| **ARM32 (Ligera)** | `armeabi-v7a` | 13.5 MB | Dispositivos Android antiguos de 32 bits (protocolos DNS/túnel compatibles). | [Descargar APK](https://github.com/Depwisescript/DepwiseVPN-Releases/releases/latest/download/DepwiseVPN-armeabi-v7a.apk) |
+| **ARM64 (Recomendada)** | `arm64-v8a` | 49.1 MB | Teléfonos Android modernos de 64 bits (motor completo). | [Descargar APK](https://github.com/Depwisescript/DepwiseVPN-Releases/releases/latest/download/DepwiseVPN-arm64-v8a.apk) |
+| **Universal** | `arm64-v8a` + `armeabi-v7a` | 59.3 MB | Instalador único compatible con 64 bits y 32 bits. | [Descargar APK](https://github.com/Depwisescript/DepwiseVPN-Releases/releases/latest/download/DepwiseVPN-universal.apk) |
+| **ARM32 (Ligera)** | `armeabi-v7a` | 15.0 MB | Dispositivos Android antiguos de 32 bits (protocolos DNS/túnel compatibles). | [Descargar APK](https://github.com/Depwisescript/DepwiseVPN-Releases/releases/latest/download/DepwiseVPN-armeabi-v7a.apk) |
 
 > **Tip:** Si no sabes qué arquitectura usa tu teléfono, descarga **`DepwiseVPN-universal.apk`**. En la mayoría de equipos actuales (2018 en adelante), **`DepwiseVPN-arm64-v8a.apk`** es la opción ideal y más ligera.
 
@@ -40,9 +40,9 @@ Todas las APKs están firmadas con esquemas **V1 + V2 + V3** usando la llave ofi
 
 | Archivo | SHA-256 |
 | :--- | :--- |
-| `DepwiseVPN-arm64-v8a.apk` | `1cc18665888f77b9a217a8def3771325285b9459b5dbca0b7840a61c7fd0f61c` |
-| `DepwiseVPN-universal.apk` | `02e505a5978cdb830720951f35bc75e5b727beeee9c3850d809039b7db4f6d8e` |
-| `DepwiseVPN-armeabi-v7a.apk` | `ad49342f2e11a5298e594a1a91f8f5523169101cd1dd8fbec9ab603551f3e092` |
+| `DepwiseVPN-arm64-v8a.apk` | `f240f6b80e424e107062605334fdb3e5cb03a9b1c777128d68f48fd8e3db7e63` |
+| `DepwiseVPN-universal.apk` | `9eb3570918d6b1ccb2c376a273982ad925e0515ba4f173690b6b391f5045ea54` |
+| `DepwiseVPN-armeabi-v7a.apk` | `1fa4083212255d7e31c452aab0d27cadc69037155af2cc48321546a77a2838ca` |
 
 ```bash
 sha256sum DepwiseVPN-arm64-v8a.apk DepwiseVPN-universal.apk DepwiseVPN-armeabi-v7a.apk
@@ -64,15 +64,16 @@ Depwise VPN integra **17 modos de túnel** organizados para máxima compatibilid
 
 ---
 
-## Novedades Destacadas en `v1.6.2`
+## Novedades Destacadas en `v1.6.3`
 
-- **Aviso inteligente de actualizaciones OTA con verificación real de internet:** comprueba nuevas versiones solo cuando existe conexión validada o un túnel VPN activo (incluidos servidores preconfigurados), reintentando automáticamente al conectarse o recuperar red.
-- **Notificación de actualización en segundo plano:** avisa mediante notificación local si se detecta una nueva versión mientras la app está minimizada (respetando permisos de Android 13+).
-- **Mensajes y diálogo de actualización traducidos a los 7 idiomas:** distingue correctamente entre *"Ya tienes la última versión"*, *"Sin conexión a internet"* y errores temporales.
-- **Catálogo integrado depurado (`399` servidores de Red Global):** limpieza de fuentes externas retiradas y sincronización más ligera.
+- **Integración nativa de Unity Ads (`4.17.0`) adaptable a la velocidad y diferida:** reemplaza la monetización anterior con carga secuencial según la velocidad real de red (`FAST` / `MEDIUM` / `SLOW`), respaldo automático en anuncios recompensados, limpieza de tareas `WorkManager` cuando no hay red usable y descarga en segundo plano al conectar para mostrar el anuncio al volver a la aplicación (con textos en los 7 idiomas).
+- **Motor `Socks5Server` optimizado:** grupos de hilos separados con liberación por inactividad, socket UDP bajo demanda, buffers ajustados y tiempos de cierre adaptativos para evitar saturación y cortes en otras apps.
+- **Enrutamiento interno inteligente para actualizaciones, catálogo y anuncios:** permite usar el túnel VPN en los 9 modos protegidos por `VpnService.protect()` (SSH/HTTP/XHTTP) manteniendo el aislamiento seguro para binarios nativos.
+- **Compatibilidad Android `5.0+` (API 21–36), `0` errores de Lint y catálogo depurado (`395` servidores):** corrección de avisos de API en versiones antiguas y sincronización del catálogo global (`versionCode 65`).
 
-### Aspectos heredados de `v1.6.0`–`v1.6.1`
+### Aspectos heredados de `v1.6.0`–`v1.6.2`
 
+- **Aviso inteligente de actualizaciones OTA con verificación real de internet**, notificación local en segundo plano y diálogos traducidos a los 7 idiomas.
 - **Selección y favoritos por clave única, filtro local preciso y autenticación dinámica en Java puro.**
 - **4 nuevos protocolos DNS de última generación:** **SoarDNS**, **Slipstream**, **VayDNS** y **NoizDNS**.
 - **Blindaje de seguridad `DW3:` y librería nativa `libdwsec.so`:** cifrado `AES-256-GCM` con `PBKDF2-HMAC-SHA256` (30 000 iteraciones) vinculado al certificado de firma, retrocompatible con archivos `DW2:` y `V1`.
@@ -96,7 +97,7 @@ Detección automática según el sistema o cambio manual desde **Ajustes** o el 
 
 ## Guía Rápida de Instalación
 
-1. Descarga la APK recomendada desde la tabla de [Descarga Directa](#descarga-directa-v162) (o desde [Releases](https://github.com/Depwisescript/DepwiseVPN-Releases/releases/latest)).
+1. Descarga la APK recomendada desde la tabla de [Descarga Directa](#descarga-directa-v163) (o desde [Releases](https://github.com/Depwisescript/DepwiseVPN-Releases/releases/latest)).
 2. Abre el archivo descargado en tu dispositivo Android.
 3. Si el sistema lo solicita, autoriza **Instalar aplicaciones desconocidas** para tu navegador o gestor de archivos.
 4. Instala (o actualiza sobre tu versión anterior sin perder tus datos si coincide la firma oficial).
